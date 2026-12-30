@@ -75,6 +75,7 @@ class WineUtilsTest {
         assertEquals(false, WineUtils.usesWineWmDecoders("proton-9.0-arm64ec", true))
         assertEquals(false, WineUtils.usesWineWmDecoders("proton-11.0-1-x86_64", true))
         assertEquals(false, WineUtils.usesWineWmDecoders("wine-9.2-x86_64", true))
+        assertEquals(false, WineUtils.usesWineWmDecoders("wine-10.0-x86_64", true))
     }
 
     private fun wmDecoderOverrides(useNative: Boolean, wineDecoders: Boolean): List<String?> {

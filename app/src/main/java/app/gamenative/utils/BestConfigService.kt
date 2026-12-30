@@ -924,7 +924,7 @@ object BestConfigService {
 
                 if (!isHtml5 && (!originalJson.has("wineVersion") || originalJson.isNull("wineVersion"))) {
                     if (containerVariant.equals(Container.GLIBC, ignoreCase = true)) {
-                        originalJson.put("wineVersion", "wine-9.2-x86_64")
+                        originalJson.put("wineVersion", "wine-10.0-x86_64")
                     }
                     else {
                         Timber.tag("BestConfigService").w("wineVersion is missing or null in original config, returning empty map")
